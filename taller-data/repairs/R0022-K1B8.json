@@ -10,7 +10,7 @@
     "model": "J6",
     "serial": null,
     "issue": "Desajuste . \nSe habia caido \nSe pego\n",
-    "status": "completed",
+    "status": "delivered",
     "notes": null,
     "clientPhones": [],
     "clientPhone": null,
@@ -36,6 +36,10 @@
     ],
     "parts": [],
     "id": "R0022-K1B8",
-    "updatedAt": 1796228485672
+    "updatedAt": 1796228499476,
+    "deliveredAt": 1796228499478,
+    "staleDismissed": null,
+    "preNoDevolutionStatus": null,
+    "noDevolutionAt": null
   }
 }
