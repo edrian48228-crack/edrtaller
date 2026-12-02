@@ -360,6 +360,106 @@
   "pendings": [],
   "suppliers": [
     {
+      "name": "VendedorSaldo",
+      "company": null,
+      "phones": [
+        "51902085"
+      ],
+      "phone": "51902085",
+      "email": null,
+      "address": null,
+      "parts": [
+        "Saldo por cantidad"
+      ],
+      "notes": null,
+      "id": "PR0009-K1B8",
+      "createdAt": 1796165379316,
+      "updatedAt": 1796165379316
+    },
+    {
+      "name": "Vendedor",
+      "company": null,
+      "phones": [
+        "54069357"
+      ],
+      "phone": "54069357",
+      "email": null,
+      "address": null,
+      "parts": [
+        "Cosas por cantidad"
+      ],
+      "notes": null,
+      "id": "PR0008-K1B8",
+      "createdAt": 1796165320844,
+      "updatedAt": 1796165320844
+    },
+    {
+      "name": "Vendedor",
+      "company": null,
+      "phones": [
+        "59176390"
+      ],
+      "phone": "59176390",
+      "email": null,
+      "address": "Pedro A Perez entre Prado y Jesus del Sol. #760",
+      "parts": [],
+      "notes": null,
+      "id": "PR0007-K1B8",
+      "createdAt": 1796165194303,
+      "updatedAt": 1796165194303
+    },
+    {
+      "name": "Vendedor",
+      "company": null,
+      "phones": [
+        "58324251"
+      ],
+      "phone": "58324251",
+      "email": null,
+      "address": null,
+      "parts": [
+        "Cables"
+      ],
+      "notes": null,
+      "id": "PR0006-K1B8",
+      "createdAt": 1796164940911,
+      "updatedAt": 1796165005655
+    },
+    {
+      "name": "Vendedor",
+      "company": null,
+      "phones": [
+        "54069357"
+      ],
+      "phone": "54069357",
+      "email": null,
+      "address": "1 oeste entre 8 y 9 norte. A mano izquierda a mitad.",
+      "parts": [
+        "Micas, cargadores, cables"
+      ],
+      "notes": null,
+      "id": "PR0005-K1B8",
+      "createdAt": 1796164816928,
+      "updatedAt": 1796164816928
+    },
+    {
+      "name": "Vendedor",
+      "company": null,
+      "phones": [
+        "54683031"
+      ],
+      "phone": "54683031",
+      "email": null,
+      "address": "Ahogado entre 8 y 9 norte. A mano derecha a mitad, bajando ahogado",
+      "parts": [
+        "Cover , cargadores, cables y cargadores"
+      ],
+      "notes": null,
+      "id": "PR0004-K1B8",
+      "createdAt": 1796164653174,
+      "updatedAt": 1796164653174
+    },
+    {
       "name": "Vendedor",
       "company": null,
       "phones": [
@@ -411,7 +511,7 @@
       "updatedAt": 1795467615344
     }
   ],
-  "supplierCounter": 4,
+  "supplierCounter": 10,
   "repairIds": [
     "R0019-K1B8",
     "R0018-K1B8",
