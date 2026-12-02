@@ -3,7 +3,7 @@
   "schema": 1,
   "schemaVersion": 10,
   "counter": 21,
-  "txCounter": 14,
+  "txCounter": 15,
   "pendCounter": 3,
   "settings": {
     "appName": "RepairPro EDR",
@@ -101,6 +101,21 @@
     "githubSharedAt": 1795108799716
   },
   "transactions": [
+    {
+      "type": "sale",
+      "product": "Mica",
+      "quantity": 1,
+      "unitPrice": 0,
+      "unitCost": 1200,
+      "costTotal": 1200,
+      "total": 1200,
+      "date": 1796230800000,
+      "counterparty": null,
+      "notes": null,
+      "id": "T0014-K1B8",
+      "createdAt": 1796223936791,
+      "updatedAt": 1796223936791
+    },
     {
       "type": "purchase",
       "product": "Mica protectora",
