@@ -10,7 +10,7 @@
     "model": "9A",
     "serial": null,
     "issue": "Sulfalto en el puerto ",
-    "status": "completed",
+    "status": "delivered",
     "notes": null,
     "clientPhones": [],
     "clientPhone": null,
@@ -36,6 +36,10 @@
     ],
     "parts": [],
     "id": "R0021-K1B8",
-    "updatedAt": 1796226265616
+    "updatedAt": 1796226316982,
+    "deliveredAt": 1796226316982,
+    "staleDismissed": null,
+    "preNoDevolutionStatus": null,
+    "noDevolutionAt": null
   }
 }
