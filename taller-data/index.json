@@ -2,7 +2,7 @@
   "kind": "index",
   "schema": 1,
   "schemaVersion": 10,
-  "counter": 21,
+  "counter": 22,
   "txCounter": 15,
   "pendCounter": 3,
   "settings": {
@@ -528,6 +528,7 @@
   ],
   "supplierCounter": 10,
   "repairIds": [
+    "R0021-K1B8",
     "R0020-K1B8",
     "R0019-K1B8",
     "R0018-K1B8",
