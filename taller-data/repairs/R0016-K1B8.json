@@ -10,7 +10,7 @@
     "model": "S7",
     "serial": null,
     "issue": "Posible osolecencia en la bateria o posible flasheo ; y no carga ",
-    "status": "pending",
+    "status": "delivered",
     "notes": "Telf  bueb estado .sin asesorios \nDiagnosticarlo",
     "clientPhones": [
       "21374816"
@@ -18,7 +18,7 @@
     "clientPhone": "21374816",
     "dueDate": null,
     "createdAt": 1795108292000,
-    "price": null,
+    "price": 9500,
     "deposit": null,
     "warrantyDays": null,
     "devicePhotos": [
@@ -41,7 +41,10 @@
     ],
     "parts": [],
     "id": "R0016-K1B8",
-    "updatedAt": 1795186675197,
-    "deliveredAt": null
+    "updatedAt": 1795873211421,
+    "deliveredAt": 1795873211421,
+    "staleDismissed": null,
+    "preNoDevolutionStatus": null,
+    "noDevolutionAt": null
   }
 }
