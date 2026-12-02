@@ -10,7 +10,7 @@
     "model": "9A",
     "serial": null,
     "issue": "Puerto de carga ",
-    "status": "pending",
+    "status": "delivered",
     "notes": "Mica partida . Buen estado",
     "clientPhones": [],
     "clientPhone": null,
@@ -38,6 +38,10 @@
     ],
     "parts": [],
     "id": "R0020-K1B8",
-    "updatedAt": 1796223810424
+    "updatedAt": 1796223828286,
+    "deliveredAt": 1796223828286,
+    "staleDismissed": null,
+    "preNoDevolutionStatus": null,
+    "noDevolutionAt": null
   }
 }
