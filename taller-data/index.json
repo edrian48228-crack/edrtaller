@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 5,
+  "pendCounter": 6,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,19 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Rogelio",
+      "phones": [
+        "52763093"
+      ],
+      "phone": "52763093",
+      "date": null,
+      "address": "Vortex j24 unñock y samsung A12",
+      "details": "Unlock",
+      "id": "P0005-K1B8",
+      "createdAt": 1796310790387,
+      "updatedAt": 1796310790387
+    },
     {
       "name": "Yordis",
       "phones": [
