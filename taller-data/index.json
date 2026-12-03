@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 3,
+  "pendCounter": 4,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -372,7 +372,21 @@
       "updatedAt": 1794860638913
     }
   ],
-  "pendings": [],
+  "pendings": [
+    {
+      "name": "Tati",
+      "phones": [
+        "54579720"
+      ],
+      "phone": "54579720",
+      "date": null,
+      "address": null,
+      "details": "Busca cover redmi a1 para mujer",
+      "id": "P0003-K1B8",
+      "createdAt": 1796305582486,
+      "updatedAt": 1796305595974
+    }
+  ],
   "suppliers": [
     {
       "name": "VendedorSaldo",
