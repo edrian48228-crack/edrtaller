@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 7,
+  "pendCounter": 8,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,19 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Yusileidis",
+      "phones": [
+        "50582428"
+      ],
+      "phone": "50582428",
+      "date": null,
+      "address": null,
+      "details": "Busca placa para samsung g5530a",
+      "id": "P0007-K1B8",
+      "createdAt": 1796315430848,
+      "updatedAt": 1796315430848
+    },
     {
       "name": "Leyanis",
       "phones": [
