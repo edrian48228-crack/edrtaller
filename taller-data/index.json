@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 4,
+  "pendCounter": 5,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,19 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Yordis",
+      "phones": [
+        "58028633"
+      ],
+      "phone": "58028633",
+      "date": null,
+      "address": null,
+      "details": "Busca cover para motorola g5 estilo",
+      "id": "P0004-K1B8",
+      "createdAt": 1796306466572,
+      "updatedAt": 1796306466572
+    },
     {
       "name": "Tati",
       "phones": [
