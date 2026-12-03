@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 6,
+  "pendCounter": 7,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,19 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Leyanis",
+      "phones": [
+        "63706683"
+      ],
+      "phone": "63706683",
+      "date": null,
+      "address": null,
+      "details": "Cover de motog05...",
+      "id": "P0006-K1B8",
+      "createdAt": 1796311522325,
+      "updatedAt": 1796311522325
+    },
     {
       "name": "Rogelio",
       "phones": [
