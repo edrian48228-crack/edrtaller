@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 8,
+  "pendCounter": 9,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,19 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Yuri",
+      "phones": [
+        "53905069"
+      ],
+      "phone": "53905069",
+      "date": null,
+      "address": null,
+      "details": "Busca cover para redmi a5",
+      "id": "P0008-K1B8",
+      "createdAt": 1796482535884,
+      "updatedAt": 1796482535884
+    },
     {
       "name": "Yusileidis",
       "phones": [
