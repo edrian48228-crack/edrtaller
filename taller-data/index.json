@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 9,
+  "pendCounter": 10,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,19 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Karen",
+      "phones": [
+        "59799543"
+      ],
+      "phone": "59799543",
+      "date": null,
+      "address": null,
+      "details": "Busca cover del redmi azul claro",
+      "id": "P0009-K1B8",
+      "createdAt": 1796485995565,
+      "updatedAt": 1796485995565
+    },
     {
       "name": "Yuri",
       "phones": [
