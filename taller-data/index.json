@@ -4,7 +4,7 @@
   "schemaVersion": 10,
   "counter": 24,
   "txCounter": 15,
-  "pendCounter": 10,
+  "pendCounter": 11,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -373,6 +373,17 @@
     }
   ],
   "pendings": [
+    {
+      "name": "Yarina",
+      "phones": [],
+      "phone": null,
+      "date": null,
+      "address": null,
+      "details": "Llevar pantalla de samsung A12 a su casa",
+      "id": "P0010-K1B8",
+      "createdAt": 1796493586107,
+      "updatedAt": 1796493586107
+    },
     {
       "name": "Karen",
       "phones": [
