@@ -9,9 +9,9 @@
     "brand": null,
     "model": "Samsums A 12",
     "serial": null,
-    "issue": "Led de la pantalla en mal estado ",
+    "issue": "Led de la pantalla en mal estado,  llama y se escucha, a veces muestra la imagen otras veces no muestra nada.",
     "status": "pending",
-    "notes": "Mica partida no se abrio ahora . No se como esta por dentro .el boton medio suelto  .",
+    "notes": "Mica partida, marco regular medio levantado . La peineta o fpc del display tiene 2 pines dañados .el boton medio suelto",
     "clientPhones": [
       "63997826"
     ],
@@ -40,7 +40,7 @@
     ],
     "parts": [],
     "id": "R0013-K1B8",
-    "updatedAt": 1795101563878,
+    "updatedAt": 1796410406515,
     "deliveredAt": null
   }
 }
