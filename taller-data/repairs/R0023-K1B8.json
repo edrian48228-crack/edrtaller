@@ -10,7 +10,7 @@
     "model": null,
     "serial": null,
     "issue": "Pantalla hay que pegarla \nAjuste conplementario",
-    "status": "pending",
+    "status": "delivered",
     "notes": null,
     "clientPhones": [],
     "clientPhone": null,
@@ -36,7 +36,10 @@
     ],
     "parts": [],
     "id": "R0023-K1B8",
-    "updatedAt": 1796231797946,
-    "deliveredAt": null
+    "updatedAt": 1796935219527,
+    "deliveredAt": 1796935219527,
+    "staleDismissed": null,
+    "preNoDevolutionStatus": null,
+    "noDevolutionAt": null
   }
 }
