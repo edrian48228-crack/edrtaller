@@ -10,7 +10,7 @@
     "model": null,
     "serial": null,
     "issue": "Paquete de juegos ",
-    "status": "completed",
+    "status": "delivered",
     "notes": null,
     "clientPhones": [
       "53161753"
@@ -36,7 +36,10 @@
     "naFields": [],
     "parts": [],
     "id": "R0018-K1B8",
-    "updatedAt": 1795787799296,
-    "deliveredAt": null
+    "updatedAt": 1796935253842,
+    "deliveredAt": 1796935253842,
+    "staleDismissed": null,
+    "preNoDevolutionStatus": null,
+    "noDevolutionAt": null
   }
 }
