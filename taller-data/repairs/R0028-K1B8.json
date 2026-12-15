@@ -10,13 +10,13 @@
     "model": null,
     "serial": null,
     "issue": "Receteo ; cuenta play storp .apk ",
-    "status": "pending",
+    "status": "completed",
     "notes": null,
     "clientPhones": [],
     "clientPhone": null,
-    "dueDate": null,
+    "dueDate": 1797094800000,
     "createdAt": 1797094800000,
-    "price": null,
+    "price": 3500,
     "deposit": null,
     "warrantyDays": 10,
     "devicePhotos": [
@@ -34,7 +34,7 @@
     "naFields": [],
     "parts": [],
     "id": "R0028-K1B8",
-    "updatedAt": 1797093436779,
+    "updatedAt": 1797097883108,
     "deliveredAt": null
   }
 }
