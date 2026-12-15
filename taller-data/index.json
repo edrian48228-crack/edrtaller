@@ -2,9 +2,9 @@
   "kind": "index",
   "schema": 1,
   "schemaVersion": 10,
-  "counter": 24,
+  "counter": 31,
   "txCounter": 15,
-  "pendCounter": 11,
+  "pendCounter": 14,
   "settings": {
     "appName": "RepairPro EDR",
     "logo": null,
@@ -374,28 +374,43 @@
   ],
   "pendings": [
     {
-      "name": "Yarina",
-      "phones": [],
-      "phone": null,
+      "name": "Chachi",
+      "phones": [
+        "50073569"
+      ],
+      "phone": "50073569",
       "date": null,
       "address": null,
-      "details": "Llevar pantalla de samsung A12 a su casa. Blanca que vive debajo de casa de chiqui.",
-      "id": "P0010-K1B8",
-      "createdAt": 1796493586107,
-      "updatedAt": 1796493613898
+      "details": "Busca cover  Samsung J2 core",
+      "id": "P0013-K1B8",
+      "createdAt": 1797350682914,
+      "updatedAt": 1797350682914
     },
     {
-      "name": "Karen",
+      "name": "Roberto",
       "phones": [
-        "59799543"
+        "21384650"
       ],
-      "phone": "59799543",
+      "phone": "21384650",
       "date": null,
       "address": null,
-      "details": "Busca cover del redmi azul claro",
-      "id": "P0009-K1B8",
-      "createdAt": 1796485995565,
-      "updatedAt": 1796485995565
+      "details": "Busca un movil . Nuevo",
+      "id": "P0012-K1B8",
+      "createdAt": 1797001330610,
+      "updatedAt": 1797001330610
+    },
+    {
+      "name": "Anabel",
+      "phones": [
+        "63616806"
+      ],
+      "phone": "63616806",
+      "date": null,
+      "address": null,
+      "details": "Redmi A3 rosado o morado robotico",
+      "id": "P0011-K1B8",
+      "createdAt": 1796999559826,
+      "updatedAt": 1796999559826
     },
     {
       "name": "Yuri",
@@ -463,7 +478,7 @@
       "updatedAt": 1796306466572
     },
     {
-      "name": "Tati",
+      "name": "Tati URGENTE COVER Y PEGAR PANTALLA",
       "phones": [
         "54579720"
       ],
@@ -473,7 +488,7 @@
       "details": "Busca cover redmi a1 para mujer",
       "id": "P0003-K1B8",
       "createdAt": 1796305582486,
-      "updatedAt": 1796305595974
+      "updatedAt": 1796999214076
     }
   ],
   "suppliers": [
@@ -631,6 +646,13 @@
   ],
   "supplierCounter": 10,
   "repairIds": [
+    "R0030-K1B8",
+    "R0029-K1B8",
+    "R0028-K1B8",
+    "R0027-K1B8",
+    "R0026-K1B8",
+    "R0025-K1B8",
+    "R0024-K1B8",
     "R0023-K1B8",
     "R0022-K1B8",
     "R0021-K1B8",
@@ -664,7 +686,6 @@
     "R0015-K1B8",
     "R0016-K1B8",
     "R0017-K1B8",
-    "R0023-EB5K",
     "R0030-EB5K",
     "R0031-EB5K",
     "R0032-EB5K"
